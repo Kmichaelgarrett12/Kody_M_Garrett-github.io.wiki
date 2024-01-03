@@ -1,2 +1,2 @@
-Welcome to the Kody M. Garrett-github.io wiki!
+Welcome to my website! My name is Kody Garret and I'm a Pre-Medical student at Utah Valley University.
 
